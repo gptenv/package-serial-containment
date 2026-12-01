@@ -1,0 +1,66 @@
+{
+  "request": {
+    "root": "pallet",
+    "packages": [
+      {
+        "id": "pallet",
+        "children": [
+          "outer",
+          "extra"
+        ],
+        "serials": []
+      },
+      {
+        "id": "outer",
+        "children": [
+          "inner"
+        ],
+        "serials": [
+          "b"
+        ]
+      },
+      {
+        "id": "inner",
+        "children": [],
+        "serials": [
+          "a"
+        ]
+      },
+      {
+        "id": "extra",
+        "children": [
+          "inner"
+        ],
+        "serials": [
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "scans": [
+      "a",
+      "a",
+      "x",
+      "b"
+    ]
+  },
+  "result": {
+    "manifest_serials": 3,
+    "matched_serials": 2,
+    "missing_serials": [
+      "c"
+    ],
+    "unmanifested_scans": [
+      "x"
+    ],
+    "duplicate_scans": [
+      "a"
+    ],
+    "duplicate_serials": [
+      "b"
+    ],
+    "repeated_packages": [
+      "inner"
+    ]
+  }
+}
